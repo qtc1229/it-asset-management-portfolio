@@ -1,2 +1,58 @@
-# it-asset-management-portfolio
-Runnable IT asset management portfolio: reminders, AI Q&amp;A, SaaS analytics, and employee wellness support.
+# IT 资产管理作品集（通用版）
+
+这是一套面向企业 IT 支持与资产管理场景的可运行作品集，包含自动提醒、智能问答、SaaS 数据分析和员工心理健康辅助四个独立方案。项目使用通用组织、资产和业务数据，不依赖特定公司环境。
+
+## 作品内容
+
+| 方案 | 项目 | 主要能力 | 技术栈 |
+| --- | --- | --- | --- |
+| 一 | 软件许可证到期提醒 | 读取资产台账、计算到期天数、生成分级提醒 | Python、pandas、Excel |
+| 二 | IT 资产 AI 助手 | SQLite 本地知识库优先、DeepSeek 补充问答 | Python、SQLite、DeepSeek API |
+| 三 | SaaS 订阅分析 | 费用、席位、部门使用率和优化建议 | Python、pandas、matplotlib |
+| 四 | AI 员工心理健康辅助 | 对话支持、趋势指标和报告生成 | Node.js、Express、DeepSeek API |
+
+## 下载
+
+在 [Releases](https://github.com/qtc1229/it-asset-management-portfolio/releases/latest) 下载完整 ZIP 包，解压后即可查看全部源码、示例数据和说明文档。
+
+## 快速运行
+
+Windows 10/11：
+
+1. 双击 `01-交付作品\第一步：安装环境.bat` 检查并安装依赖。
+2. 双击 `01-交付作品\源代码\launch.bat` 打开作品导航。
+3. 在导航页选择任一方案启动。
+
+方案二没有 API Key 时仍可使用本地知识库。方案四的 AI 对话需要配置 DeepSeek API Key。
+
+## API 配置
+
+公共发布包保留原有 DeepSeek API 地址和模型配置，但不会公开作者的私有 Key。请使用自己的 Key：
+
+- 方案二：编辑 `01-交付作品\源代码\方案二-IT资产AI助手\config.json`
+- 方案四：编辑 `01-交付作品\源代码\方案四-AI员工心理健康诊断\tutor-ai-backend\.env`
+
+API Key 可从 DeepSeek 开放平台申请。不要把真实 Key 提交到公开仓库。
+
+## 目录
+
+```text
+01-交付作品/   可运行程序、源码、示例数据
+02-说明文档/   使用说明、技术实现与项目总览
+03-过程记录/   需求分析、测试与迭代记录
+```
+
+## 项目特点
+
+- 以真实 IT 运营流程为背景，但数据和品牌均已通用化
+- 既有本地离线能力，也展示 API 集成和全栈开发
+- 提供 Windows 启动脚本、安装脚本、示例数据和完整文档
+- 每个方案可独立运行和演示
+
+## 免责声明
+
+方案四仅用于技术作品演示和一般性员工关怀辅助，不构成医疗诊断、心理治疗或危机干预建议。
+
+## 作者
+
+钱天晨 / Qian Tianchen
